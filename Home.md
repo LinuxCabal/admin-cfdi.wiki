@@ -6,6 +6,8 @@ https://www.youtube.com/watch?v=C3n0zMTtbEQ
 
 http://linuxmanr4.com/2015/01/20/descargar-los-xml-del-sat-de-una-manera-mas-sencilla/
 
+http://blog.facturalibre.net/stories/admin-cfdi2.html
+
 Ideas para la aplicación:
 
 1. Apegarse a PEP8 en la generación de código nuevo (\url{http://recursospython.com/pep8es.pdf)}
