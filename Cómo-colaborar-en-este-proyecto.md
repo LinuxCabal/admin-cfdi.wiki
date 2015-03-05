@@ -17,7 +17,7 @@ colaboradores:
      git pull lc develop
 
 ## En qué ayudar
-Revisa la lista de issues, escoge algo te te llame la
+Revisa la [lista de issues](https://github.com/LinuxCabal/admin-cfdi/issues), escoge algo te te llame la
 atención, como corregir algún bug, crear una nueva funcionalidad
 o documentar.
 
@@ -53,7 +53,7 @@ git push origin tema
    incluye una breve descripción del para qué o porqué de tu
    solicitud.
 
-## Lineamientos para la documenatción
+## Lineamientos para la documentación
 1. Incluye una docstring en funciones o métodos nuevos que se agreguen,
    puede ser de una línea indicando el valor que se regresa o qué hace
    la función o método
