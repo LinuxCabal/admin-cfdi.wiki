@@ -1,12 +1,28 @@
+La primera vez, clona el repositorio:
+
 1. Haz un fork del repositorio a tu cuenta en github
 1. Clona a tu PC o laptop el repositorio de tu cuenta
 
      git clone git@github.com:tucuenta/admin-cfdi.git
 
+Si ya tienes un repositorio local en el que has estado
+trabajando antes, pon la rama develop
+al día con el repositorio en LinuxCabal, donde podrían
+haber cambios que se hayan aceptado de otros
+colaboradores:
+
+     git remote add lc https://github.com/LinuxCabal/admin-cfdi.git
+     git pull lc develop
+
+Ahora sí, para trabajar en un tema:
+
 1. Crea una rama a partir de la rama develop:
 
      git checkout -b tema develop
 
+   *tema* podrá ser un nombre que indica qué vas a trabajar,
+   por ejemplo: mejorar-reportes o corregir-indice-incorrecto,
+   etc.
 1. Trabaja en resolver algún bug o crear una nueva funcionalidad,
    procura que el diff de cada commit pueda ser entendido por los
    demás.  Si hay más de algún cambio, haz un commit para cada uno.
