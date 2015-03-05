@@ -1,3 +1,8 @@
+## En qué ayudar
+Revisa la [lista de issues](https://github.com/LinuxCabal/admin-cfdi/issues), escoge algo te te llame la
+atención, como corregir algún bug, crear una nueva funcionalidad
+o documentar.
+
 ## Empezando
 Si es la primera vez, clona el repositorio:
 
@@ -15,11 +20,6 @@ colaboradores:
 
      git remote add lc https://github.com/LinuxCabal/admin-cfdi.git
      git pull lc develop
-
-## En qué ayudar
-Revisa la [lista de issues](https://github.com/LinuxCabal/admin-cfdi/issues), escoge algo te te llame la
-atención, como corregir algún bug, crear una nueva funcionalidad
-o documentar.
 
 ## Lineamientos para el código
 
@@ -40,6 +40,7 @@ git checkout -b tema develop
    *tema* podrá ser un nombre que indica qué vas a trabajar,
    por ejemplo: mejorar-reportes o corregir-indice-incorrecto,
    etc.
+
 1. procura que el diff de cada commit pueda ser entendido por los
    demás.  Si hay más de algún cambio, haz un commit para cada uno.
 1. Prueba tus cambios
