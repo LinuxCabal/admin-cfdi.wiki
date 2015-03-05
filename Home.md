@@ -1,8 +1,8 @@
 Bienvenido(a) al wiki de admin-cfdi
 
-# [[Cómo colaborar en este proyecto]]
+## [[Cómo colaborar en este proyecto]]
 
-# Enlaces
+## Enlaces
 
 https://pad.riseup.net/p/pythoncabal
 
