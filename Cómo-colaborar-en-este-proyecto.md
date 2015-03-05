@@ -43,3 +43,17 @@ Ahora sí, s trabajar:
    en LinuxCabal,
    incluye una breve descripción del para qué o porqué de tu
    solicitud.
+
+## Documentación
+Necesitas instalar [Sphinx](http://sphinx-doc.org/),
+ya sea en un ambiente virtual si lo usas:
+
+    pip install Sphinx
+
+o en tu distro con un comando así en Debian/Ubuntu por ejemplo:
+
+    apt-get python3-sphinx
+La documentación del proyecto está en la carpeta *docs*, consta de
+varios archivos .rst en StructuredText.  Para una introducción,
+lee [reStructuredText Primer](http://sphinx-doc.org/rest.html#rst-primer),
+es muy fácil aprenderlo.
