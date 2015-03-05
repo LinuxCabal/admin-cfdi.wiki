@@ -53,6 +53,11 @@ git push origin tema
    incluye una breve descripción del para qué o porqué de tu
    solicitud.
 
+## Lineamientos para la documenatción
+1. Incluye una docstring en funciones o métodos nuevos que se agreguen,
+   puede ser de una línea indicando el valor que se regresa o qué hace
+   la función o método
+
 ## Documentación
 Necesitas instalar [Sphinx](http://sphinx-doc.org/),
 ya sea en un ambiente virtual si lo usas:
