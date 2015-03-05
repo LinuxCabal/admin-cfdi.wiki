@@ -21,13 +21,22 @@ Revisa la lista de issues, escoge algo te te llame la
 atención, como corregir algún bug, crear una nueva funcionalidad
 o documentar.
 
+## Lineamientos para el código
+
+1. Revisa que el código nuevo cumpla con
+   [PEP8](http://recursospython.com/pep8es.pdf)
+
+1. Crea pruebas unitarias antes de refactorizar.  Lee
+   [Testing Your Code](http://docs.python-guide.org/en/latest/writing/tests/)
+   para aprender.
+
 ## Haciendo y enviando cambios
-Ahora sí, s trabajar:
+Ahora sí, a trabajar:
 
 1. Crea una rama a partir de la rama develop:
-
-     git checkout -b tema develop
-
+```
+git checkout -b tema develop
+```
    *tema* podrá ser un nombre que indica qué vas a trabajar,
    por ejemplo: mejorar-reportes o corregir-indice-incorrecto,
    etc.
@@ -35,9 +44,9 @@ Ahora sí, s trabajar:
    demás.  Si hay más de algún cambio, haz un commit para cada uno.
 1. Prueba tus cambios
 1. Cuando estén listos, empuja tu rama hacia tu repositorio:
-
-     git push origina tema
-
+```
+git push origin tema
+```
 1. Desde github, haz clic en el botón **Create Pull Request**,
    selecciona **develop** como la rama destino en el repositorio
    en LinuxCabal,
@@ -53,6 +62,7 @@ ya sea en un ambiente virtual si lo usas:
 o en tu distro con un comando así en Debian/Ubuntu por ejemplo:
 
     apt-get python3-sphinx
+
 La documentación del proyecto está en la carpeta *docs*, consta de
 varios archivos .rst en StructuredText.  Para una introducción,
 lee [reStructuredText Primer](http://sphinx-doc.org/rest.html#rst-primer),
