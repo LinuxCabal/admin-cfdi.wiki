@@ -73,3 +73,7 @@ La documentación del proyecto está en la carpeta *docs*, consta de
 varios archivos .rst en StructuredText.  Para una introducción,
 lee [reStructuredText Primer](http://sphinx-doc.org/rest.html#rst-primer),
 es muy fácil aprenderlo.
+
+Para construir la documentación:
+
+    sphinx-build -b html docs /ruta_destino
