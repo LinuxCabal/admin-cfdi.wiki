@@ -83,4 +83,5 @@ Para construir la documentación:
 
 * Si te gusta diseñar, puedes trabajar en la interfaz gráfica de la aplicación, dentro de la carpeta IMG puedes ver las imágenes usadas. 
 * Si eres contador o administrador, puedes ayudarnos con tus ideas para mejorar la herramienta.
-* Si eres entusiaste del software libre, puedes ayudarnos a probar la herramienta en diferentes entornos y a difundirla
+* Si eres entusiaste del software libre, puedes ayudarnos a probar la herramienta en diferentes entornos y a difundirla.
+* Si tienes dudas de cualquier tema mencionado, no te preocupes, ponte en contacto con cualquier miembro de la comunidad, con gusto te ayudaremos.
