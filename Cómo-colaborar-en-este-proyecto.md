@@ -1,4 +1,5 @@
 ## En qué ayudar
+
 Revisa la [lista de issues](https://github.com/LinuxCabal/admin-cfdi/issues), escoge algo te te llame la
 atención, como corregir algún bug, crear una nueva funcionalidad
 o documentar.
@@ -77,3 +78,9 @@ es muy fácil aprenderlo.
 Para construir la documentación:
 
     sphinx-build -b html docs /ruta_destino
+
+## Otras áreas para ayudar
+
+* Si te gusta diseñar, puedes trabajar en la interfaz gráfica de la aplicación, dentro de la carpeta IMG puedes ver las imágenes usadas. 
+* Si eres contador o administrador, puedes ayudarnos con tus ideas para mejorar la herramienta.
+* Si eres entusiaste del software libre, puedes ayudarnos a probar la herramienta en diferentes entornos y a difundirla
